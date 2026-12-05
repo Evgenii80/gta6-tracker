@@ -1,6 +1,13 @@
 {
-  "updated": "2026-12-05T06:47:33.294389+00:00",
+  "updated": "2026-12-05T20:04:23.681404+00:00",
   "items": [
+    {
+      "title": "Meet Leonida Man, The Worst Thing To Happen To GTA 6",
+      "link": "https://www.gamespot.com/articles/meet-leonida-man-the-worst-thing-to-happen-to-gta-6/",
+      "source": "gamespot.com",
+      "date": "2026-12-05T19:00:00+00:00",
+      "thumb": "https://www.gamespot.com/wp-content/uploads/2026/12/Grand-Theft-Auto-VI_20261121192159.jpg?w=300"
+    },
     {
       "title": "In GTA 6, The Most Dangerous Crime Is Texting And Driving",
       "link": "https://www.gamespot.com/articles/in-gta-6-the-most-dangerous-crime-is-texting-and-driving/",
@@ -63,13 +70,6 @@
       "source": "eurogamer.net",
       "date": "2026-12-03T09:32:20+00:00",
       "thumb": "https://assetsio.gnwcdn.com/GTA-6-First-Impressions---Header.png?width=690&quality=85&format=jpg&auto=webp"
-    },
-    {
-      "title": "Despite Rockstar's code-in-a-box strategy, GTA 6 is the US' best-selling physical game launch since The Legend of Zelda: Tears of the Kingdom",
-      "link": "https://www.eurogamer.net/gta-6-best-selling-physical-game-zelda",
-      "source": "eurogamer.net",
-      "date": "2026-12-02T20:26:20+00:00",
-      "thumb": "https://assetsio.gnwcdn.com/gta-6-jason_9MumaLo.jpg?width=690&quality=85&format=jpg&auto=webp"
     }
   ]
 }
