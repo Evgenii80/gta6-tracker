@@ -1,6 +1,13 @@
 {
-  "updated": "2026-12-08T17:53:14.619484+00:00",
+  "updated": "2026-12-09T03:27:33.554031+00:00",
   "items": [
+    {
+      "title": "Samsung Now Lets You Play GTA 6 Without A Console",
+      "link": "https://www.gamespot.com/articles/samsung-now-lets-you-play-gta-6-without-a-console/",
+      "source": "gamespot.com",
+      "date": "2026-12-08T18:51:42+00:00",
+      "thumb": "https://www.gamespot.com/wp-content/uploads/2026/12/gta-6-image-1.jpg?w=300"
+    },
     {
       "title": "GTA 6 leads BAFTA Games Awards 2027 longlist with 12 nominations",
       "link": "https://www.videogameschronicle.com/news/gta-6-leads-bafta-games-awards-2027-longlist-with-12-nominations/",
@@ -23,32 +30,11 @@
       "thumb": null
     },
     {
-      "title": "GTA 6’s New Update Fixes Several Mission-Breaking Bugs And Other Issues",
-      "link": "https://www.gamespot.com/articles/gta-6-new-update-fixes-several-mission-breaking-bugs-and-other-issues/",
-      "source": "gamespot.com",
-      "date": "2026-12-08T13:09:57+00:00",
-      "thumb": "https://www.gamespot.com/wp-content/uploads/2026/11/GTA-6-launch-screens-27.jpg?w=300"
-    },
-    {
       "title": "GTA 6's third big patch brings more autosave updates and critical mission fixes",
       "link": "https://www.eurogamer.net/grand-theft-auto-6-8th-december-patch-autosave-mission-fixes",
       "source": "eurogamer.net",
       "date": "2026-12-08T12:21:30+00:00",
       "thumb": "https://assetsio.gnwcdn.com/GTA-6-Crosstown-Traffic---Header.png?width=690&quality=85&format=jpg&auto=webp"
-    },
-    {
-      "title": "Obsession Star Inde Navarrette Played GTA 6 To “Calm Down” Ahead Of Golden Globe Nominations",
-      "link": "https://www.gamespot.com/articles/obsession-star-inde-navarrette-played-gta-6-to-calm-down-ahead-of-golden-globe-nominations/",
-      "source": "gamespot.com",
-      "date": "2026-12-07T21:07:37+00:00",
-      "thumb": "https://www.gamespot.com/wp-content/uploads/2026/12/Inde-Large.jpeg?w=300"
-    },
-    {
-      "title": "GTA 6 Is Bigger Than Christmas (Music)",
-      "link": "https://www.gamespot.com/articles/gta-6-is-bigger-than-christmas-music/",
-      "source": "gamespot.com",
-      "date": "2026-12-07T17:59:30+00:00",
-      "thumb": "https://www.gamespot.com/wp-content/uploads/2026/12/Jason_and_Lucia_09.jpg?w=300"
     },
     {
       "title": "GTA 6 already has snow, modders discover, sparking even more speculation there's a festive holiday event waiting to happen",
@@ -70,6 +56,20 @@
       "source": "eurogamer.net",
       "date": "2026-12-04T19:12:30+00:00",
       "thumb": "https://assetsio.gnwcdn.com/GTA-6-Lucia_bnyTxLW.jpg?width=690&quality=85&format=jpg&auto=webp"
+    },
+    {
+      "title": "One of GTA 6's best missions has two dramatically different outcomes, and nobody seems to know what causes them",
+      "link": "https://www.eurogamer.net/grand-theft-auto-6-the-cartel-heist-nicole-player-debate",
+      "source": "eurogamer.net",
+      "date": "2026-12-03T15:05:00+00:00",
+      "thumb": "https://assetsio.gnwcdn.com/gta-6-nicole-cartel-heist-outcome-1.png?width=690&quality=85&format=jpg&auto=webp"
+    },
+    {
+      "title": "Love and destruction in Vice City: the captivating dynamic at the heart of GTA 6",
+      "link": "https://www.eurogamer.net/gta-6-love-and-destruction-captivating-dynamic-at-heart",
+      "source": "eurogamer.net",
+      "date": "2026-12-03T11:58:00+00:00",
+      "thumb": "https://assetsio.gnwcdn.com/gta-hug-header.jpg?width=690&quality=85&format=jpg&auto=webp"
     }
   ]
 }
